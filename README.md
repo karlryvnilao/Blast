@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # B.L.A.S.T. — Build Guide
 
 ## FIRST TIME (new machine):
@@ -24,3 +25,6 @@ Settings → Apps → B.L.A.S.T. → Permissions → Microphone → ALLOW
 Also needs WiFi or mobile data for voice recognition
 
 ## Teacher Dashboard PIN: 1234
+=======
+# Blast
+>>>>>>> c094ba73727b2134ddd5392498bdcae5b4ae81d4
